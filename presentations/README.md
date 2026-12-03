@@ -9,6 +9,7 @@ Ce dossier regroupe les diaporamas du projet conçus au format Marp Markdown.
 
 ## 2. Contenu du dossier
 - `presentation-blog.md` : Diaporama de présentation générale du projet Blog des lauréats.
+- `presentation-sprint0.md` : Diaporama de restitution et de démonstration utilisé lors de la Sprint Review 0.
 - `presentation-sprint1.md` : Diaporama de restitution du Sprint 1 (dépôt, modélisation, architecture 2 couches).
 
 ## 3. Guide d'utilisation

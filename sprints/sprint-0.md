@@ -44,10 +44,10 @@ Chaque exigence est décomposée en tâches techniques d'une charge maximale de 
 - **Tâche T-04 (6h) :** Conduite de l'immersion terrain et formalisation de la Carte d'Empathie à 4 quadrants (`docs/analyse/empathie.md`) — **Terminé**.
 - **Tâche T-05 (6h) :** Modélisation des 3 fiches Personas archétypales du Blog (`docs/analyse/personas.md`) — **Terminé**.
 - **Tâche T-06 (6h) :** Conception, découpage INVEST et ordonnancement MoSCoW du Product Backlog initial (`scrum/product-backlog.md`) — **Terminé**.
-- **Tâche T-07 (6h) :** Modélisation arborescente du User Flow textuel complet de la page d'accueil (`docs/conception/user-flow.md`) — **En cours**.
-- **Tâche T-08 (6h) :** Spécification des design tokens et de l'UI Kit de composants Tailwind CSS et Preline UI (`docs/conception/ui-kit.md`) — **En cours**.
-- **Tâche T-09 (8h) :** Prototypage et assemblage de la maquette interactive concrète en HTML et CSS de la page d'accueil (`docs/conception/maquettes/index.html` et `docs/conception/maquettes-sprint-1.md`) — **En cours**.
-- **Tâche T-10 (4h) :** Préparation de la soutenance contradictoire de Sprint Review 0 (Jalon Go/No-Go) et animation de la Rétrospective d'équipe (`sprints/pv-review-0.md`, `sprints/retrospective-0.md`) — **À venir**.
+- **Tâche T-07 (6h) :** Modélisation arborescente du User Flow textuel complet de la page d'accueil (`docs/conception/user-flow.md`) — **Terminé**.
+- **Tâche T-08 (6h) :** Spécification des design tokens et de l'UI Kit de composants Tailwind CSS et Preline UI (`docs/conception/ui-kit.md`) — **Terminé**.
+- **Tâche T-09 (8h) :** Prototypage et assemblage de la maquette interactive concrète en HTML et CSS de la page d'accueil (`docs/conception/maquettes/index.html` et `docs/conception/maquettes-sprint-1.md`) — **Terminé**.
+- **Tâche T-10 (4h) :** Préparation de la soutenance contradictoire de Sprint Review 0 (Jalon Go/No-Go) et animation de la Rétrospective d'équipe (`sprints/pv-review-0.md`, `sprints/retrospective-0.md`, `presentations/presentation-sprint0.md`) — **Terminé**.
 
 ---
 

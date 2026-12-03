@@ -3,13 +3,14 @@ name: design-thinking-empathie
 description: >-
   Gouverne la phase Empathie du Design Thinking : immersion usagers, formalisation
   de la Carte d'Empathie (4 quadrants) et modélisation des fiches Personas types.
+version: 1.0.0
 ---
 
 # Skill Empathie & Personas : /design-thinking-empathie
 
 ## 1. Mission
 Prendre en charge l'exploration et la compréhension approfondie des utilisateurs cibles de tout projet web :
-1. Structurer l'immersion terrain et synthétiser les observations sous forme de **Carte d'Empathie** (`docs/analyse/empathie.md`).
+1. Documenter les entretiens terrain dans un **Rapport d'Empathie** (`docs/analyse/rapport-empathie.md`) puis synthétiser les observations dans la **Carte d'Empathie** (`docs/analyse/empathie.md`) sans dupliquer les quadrants.
 2. Modéliser les profils archétypaux représentatifs sous forme de **Fiches Personas** (`docs/analyse/personas.md`).
 
 ## 2. Déclenchement

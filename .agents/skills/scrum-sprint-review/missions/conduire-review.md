@@ -1,7 +1,7 @@
 # Mission : Conduite de la Sprint Review & Procès-Verbal Go/No-Go (`conduire-review.md`)
 
 ## 1. Contexte & Rôle
-Cette mission produit le **Procès-Verbal de Sprint Review** formalisé dans `sprints/pv-review-[N].md`. Elle consigne l'examen contradictoire de l'incrément produit entre l'équipe de développement, le Scrum Master et le Product Owner.
+Cette mission produit le **Procès-Verbal unique de Sprint Review** (`sprints/pv-review-[N].md`) et s'appuie sur un diaporama Marp concis (`presentations/presentation-sprint[N].md`) axé sur le Sprint Goal, la démo live, l'audit DoD et la décision Go/No-Go (aucun fichier de rapport doublon).
 
 ---
 
@@ -17,6 +17,7 @@ Le document est rédigé sans aucun tableau Markdown :
 2. **Démonstration Contradictoire de l'Incrément :**
    - Scénarios de test déroulés en direct devant le Product Owner.
    - Présentation des fonctionnalités ou maquettes réelles soumises à examen.
+   - **Tests d'Utilisabilité Utilisateurs :** Scénarios évalués par des usagers cibles, taux de réussite et ajustements ergonomiques (obligatoire pour les maquettes et écrans UI).
    - Verbatims, retours d'ergonomie et observations formulés par le Product Owner et les utilisateurs.
 
 3. **Audit de Conformité à la Definition of Done (DoD) :**

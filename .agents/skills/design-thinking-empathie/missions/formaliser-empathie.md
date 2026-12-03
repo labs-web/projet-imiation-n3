@@ -1,7 +1,7 @@
 # Mission : Formalisation de la Carte d'Empathie (`formaliser-empathie.md`)
 
 ## 1. Contexte & Rôle
-Cette mission produit la **Carte d'Empathie** formalisée dans `docs/analyse/empathie.md`. Elle intervient dans la première phase divergente du Design Thinking (phase Empathie) pour ancrer la conception du produit dans la réalité vécue des usagers.
+Cette mission produit les preuves terrain dans `docs/analyse/rapport-empathie.md` (protocole, panel interrogé, grille d'entretien, observations brutes) et la synthèse dans la **Carte d'Empathie** (`docs/analyse/empathie.md`), sans dupliquer les 4 quadrants entre les deux documents.
 
 ---
 

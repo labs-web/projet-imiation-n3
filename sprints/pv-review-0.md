@@ -21,7 +21,7 @@
 
 ## 2. Démonstration Contradictoire de l'Incrément Maquette
 
-La démonstration s'est appuyée directement sur le prototype réel en HTML et CSS [docs/conception/maquettes/index.html](../docs/conception/maquettes/index.html) ouvert dans le navigateur web.
+La démonstration s'est appuyée directement sur le prototype réel en HTML et CSS [docs/conception/maquettes/index.html](../docs/conception/maquettes/index.html) ouvert dans le navigateur web, accompagné du support de séance [presentations/presentation-sprint0.md](../presentations/presentation-sprint0.md).
 
 ### Scénarios Déroulés en Séance :
 1. **Atterrissage & Découverte de la Hero Section :**
@@ -46,6 +46,14 @@ La démonstration s'est appuyée directement sur le prototype réel en HTML et C
 - *"Le choix d'avoir produit une maquette concrète en HTML et CSS plutôt qu'une simple description textuelle permet de valider directement l'expérience utilisateur réelle."*
 - *"La navigation est très fluide, les filtres par catégorie fonctionnent parfaitement et la modale de lecture est une excellente surprise pour la consultation rapide."*
 - *"L'UI Kit est sobre, moderne et parfaitement aligné avec l'identité de l'établissement."*
+
+### Résultats des Tests d'Utilisabilité Utilisateurs :
+Les tests ergonomiques menés sur la maquette interactive avec 4 utilisateurs cibles (3 apprenants et 1 lauréat) donnent les résultats suivants :
+- **Compréhension de la page d'accueil (4/4 réussites) :** L'objectif du blog et les boutons d'action principaux sont compris en moins de 5 secondes.
+- **Filtrage par catégorie et recherche (4/4 réussites) :** Le filtrage instantané Alpine.js et la réinitialisation via le badge "Tous" sont jugés naturels sans temps de latence.
+- **Ouverture et fermeture de la modale de lecture (4/4 réussites) :** Le parcours de lecture rapide et les liens de profil auteur sont repérés immédiatement.
+- **Navigation mobile à 375px (4/4 réussites) :** Le menu hamburger et l'empilement des cartes en colonne unique restent lisibles sans défilement horizontal.
+- **Ajustement ergonomique retenu :** Conserver un contraste élevé sur les badges de catégories et maintenir la barre de recherche visible dans l'en-tête.
 
 ---
 

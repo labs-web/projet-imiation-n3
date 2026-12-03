@@ -7,7 +7,7 @@
 ## 1. Contexte & Démarche d'Immersion
 
 L'immersion utilisateurs a été conduite pour comprendre les comportements réels, les blocages psychologiques et les besoins profonds des différentes parties prenantes du projet.
-Le recueil a mobilisé des entretiens individuels qualitatifs et des observations auprès de trois groupes cibles :
+Le recueil a mobilisé des entretiens individuels qualitatifs et des observations auprès de trois groupes cibles (détaillés dans le [rapport d'empathie utilisateurs](./rapport-empathie.md)) :
 - Des apprenants actuellement en formation développement web à Solicode Tanger.
 - Des lauréats diplômés des promotions précédentes, actuellement en poste de développeur en entreprise.
 - Des formateurs et coordinateurs pédagogiques de l'établissement.
