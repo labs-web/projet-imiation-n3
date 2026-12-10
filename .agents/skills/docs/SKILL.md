@@ -23,6 +23,8 @@ Garantit la clarté conceptuelle, le respect des standards de compacité ($\le 1
 5. **Zéro Bandeau Administratif :** Interdiction des en-têtes administratives superflues ou citations de normes décontextualisées.
 6. **Encodage & Formatage :** UTF-8 sans BOM strict, zéro case à cocher markdown (`- [ ]`, `- [x]`). Utiliser exclusivement des listes à puces simples.
 7. **Zéro Arborescence dans `README.md` :** Ne jamais inclure de section « Structure du Répertoire » ou d'arbre de dossiers dans `README.md`, car ces schémas deviennent vite obsolètes.
+8. **Zéro Mention au Flux Interne :** Ne jamais citer le flux de développement interne ni ses numéros d'étapes dans les livrables projet ou apprenants.
+9. **Livrables Sans Redondance :** Produire uniquement les livrables obligatoires sans dupliquer l'information entre plusieurs documents.
 
 ## 4. Procédure Opérationnelle d'Intervention
 1. **Audit d'Inventaire :** Vérifier la présence et la fraîcheur du `README.md` à la racine du workspace et des documents associés dans `docs/`.

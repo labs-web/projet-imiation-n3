@@ -13,7 +13,7 @@ Prendre en charge la validation contradictoire et l'évaluation de l'incrément 
 1. Animer la démonstration de l'incrément produit face au Product Owner et aux parties prenantes.
 2. Auditer la conformité stricte aux critères de la **Definition of Done (DoD)** et aux critères d'acceptation des User Stories.
 3. Formaliser la décision officielle **Go / No-Go** d'autorisation du passage au sprint suivant.
-4. Produire le procès-verbal unique de revue `sprints/pv-review-[N].md` (incluant les résultats des tests d'utilisabilité si une interface est évaluée) et le support visuel concis `presentations/presentation-sprint[N].md` utilisé en séance.
+4. Produire le procès-verbal unique de revue `sprints/pv-review-[N].md` et une fiche de test Design Thinking par prototype ou incrément évalué avec les utilisateurs (`design-thinking/test-*.md`).
 
 ## 2. Déclenchement
 - **Quand l'activer :**

@@ -1,12 +1,8 @@
 # UI Kit & Design System : Blog des Lauréats
 
-> Livrable d'ingénierie logicielle — Étape 13 du flux de développement (Design Thinking : Spécification du Design System).
-
----
-
 ## 1. Fondations Graphiques & Design Tokens (Tailwind CSS)
 
-Le Design System du **Blog des Lauréats** est construit sur les standards officiels de **Tailwind CSS** et de la bibliothèque de composants accessibles **Preline UI**. Il assure une identité visuelle moderne, sobre et cohérente.
+Le Design System du **Blog des Lauréats** utilise **Tailwind CSS** et les composants **Preline UI**. Il garantit un style moderne et cohérent.
 
 ### A. Palette Chromatique
 - **Couleur Primaire (Identité & Actions) :**

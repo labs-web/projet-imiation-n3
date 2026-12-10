@@ -12,7 +12,7 @@ Cette mission produit le **Dossier de justification technique de la stack** (`do
    - Poser les critères de sélection : pérennité de l'écosystème, documentation disponible, robustesse et vélocité de développement.
 
 2. **Analyse et Justification Composant par Composant :**
-   Pour chaque brique de la solution de référence (ex: Laravel, MySQL, Tailwind, Preline UI, Alpine.js, Spatie) :
+   Pour chaque brique de la solution de référence (ex: Laravel, MySQL, Tailwind, Preline UI, Alpine.js, RBAC Natif) :
    - **Rôle du composant :** Définir la responsabilité précise de la brique au sein de l'architecture.
    - **Arguments de choix rationnels :** Exposer les atouts intrinsèques (ex: sécurité native, gain de temps, clarté architecturale, conformité aux standards).
    - **Bénéfices directs pour le projet :** Démontrer en quoi ce choix résout une contrainte concrète du produit par rapport aux alternatives.
@@ -22,7 +22,7 @@ Cette mission produit le **Dossier de justification technique de la stack** (`do
    - **Système de Base de Données :** Justifier le SGBD relationnel (ex: MySQL) pour la cohérence transactionnelle ACID et sa maturité.
    - **Design System & UI :** Justifier l'approche utility-first (ex: Tailwind CSS) et la bibliothèque de composants (ex: Preline UI) pour l'accélération du développement et l'accessibilité.
    - **Réactivité Frontend :** Justifier la bibliothèque légère (ex: Alpine.js) pour injecter de l'interactivité sans l'overhead d'une SPA complète.
-   - **Sécurité & Contrôle d'Accès :** Justifier la gestion déclarative des rôles et permissions (ex: Spatie Permission / Policies).
+   - **Sécurité & Contrôle d'Accès :** Justifier le contrôle d'accès natif adapté au besoin (ex: Policies / Gates / Enum `UserRole`).
 
 4. **Synthèse Coûts / Risques / Maintenabilité :**
    - Valider la cohérence globale de l'assemblage technique et l'absence de redondance.

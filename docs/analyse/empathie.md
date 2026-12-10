@@ -1,74 +1,51 @@
 # Carte d'Empathie : Blog des Lauréats
 
-> Livrable d'ingénierie logicielle — Étape 7 du flux de développement (Design Thinking : Immersion Utilisateurs).
+Cette carte synthétise nos entretiens terrain par profil (4 apprenants, 4 lauréats, 2 formateurs) avant les [Fiches Personas](./personas.md).
 
----
+## 1. Carte d'Empathie : Youssef (Apprenant)
+- **Ce qu'il Dit :**
+  - "Avant mon premier stage, je ne savais pas comment se passait un test technique."
+  - "J'ai besoin de conseils réels sur le marché local."
+- **Ce qu'il Fait :**
+  - Cherche des tutoriels sur Google et YouTube sans contexte local.
+  - Lit les articles surtout sur smartphone pendant ses trajets.
+- **Ce qu'il Pense :**
+  - "Les conseils d'un ancien élève valent plus qu'un tutoriel générique."
+  - "J'ai peur d'échouer aux entretiens par manque de préparation."
+- **Ce qu'il Ressent :**
+  - **Anxiété :** Stress face au premier stage et aux questions techniques.
+  - **Besoin de repères :** Envie de suivre l'exemple concret des anciens.
 
-## 1. Contexte & Démarche d'Immersion
+## 2. Carte d'Empathie : Sara (Lauréate)
+- **Ce qu'elle Dit :**
+  - "Sur LinkedIn, nos partages techniques se perdent vite dans le flux."
+  - "Je veux partager mon expérience, mais maintenir un blog prend trop de temps."
+- **Ce qu'elle Fait :**
+  - Partage des bouts de code sur GitHub sans explication écrite.
+  - Répond parfois aux apprenants sur WhatsApp sans archivage.
+- **Ce qu'elle Pense :**
+  - "Mon parcours est-il assez solide pour publier un article public ?"
+  - "Si publier demande trop d'étapes, je vais vite abandonner."
+- **Ce qu'elle Ressent :**
+  - **Fierté :** Envie d'aider les promotions suivantes et de montrer son parcours.
+  - **Isolement :** Difficulté à garder un lien régulier avec l'école.
 
-L'immersion utilisateurs a été conduite pour comprendre les comportements réels, les blocages psychologiques et les besoins profonds des différentes parties prenantes du projet.
-Le recueil a mobilisé des entretiens individuels qualitatifs et des observations auprès de trois groupes cibles (détaillés dans le [rapport d'empathie utilisateurs](./rapport-empathie.md)) :
-- Des apprenants actuellement en formation développement web à Solicode Tanger.
-- Des lauréats diplômés des promotions précédentes, actuellement en poste de développeur en entreprise.
-- Des formateurs et coordinateurs pédagogiques de l'établissement.
+## 3. Carte d'Empathie : Karim (Formateur & Modérateur)
+- **Ce qu'il Dit :**
+  - "Les retours de nos anciens rassurent beaucoup les apprenants."
+  - "Il faut vérifier la qualité des articles avant la mise en ligne."
+- **Ce qu'il Fait :**
+  - Invite parfois des anciens en classe pour des témoignages oraux.
+  - Suit l'insertion des promotions de façon manuelle.
+- **Ce qu'il Pense :**
+  - "Nos anciens forment la meilleure vitrine technique de l'école."
+- **Ce qu'il Ressent :**
+  - **Fierté pédagogique :** Satisfaction de voir les lauréats transmettre leur savoir.
+  - **Frustration :** Manque d'un outil central pour capitaliser ces retours.
 
----
-
-## 2. La Carte d'Empathie (Les 4 Quadrants)
-
-La synthèse des observations et verbatims recueillis est structurée selon les 4 quadrants fondamentaux de l'empathie :
-
-### A. Ce qu'ils Disent (Verbatims Marquants)
-- "Les réseaux sociaux comme LinkedIn sont trop formels ou trop généralistes ; nos partages techniques s'y perdent vite."
-- "Quand j'étais apprenant, je ne savais pas du tout à quoi m'attendre pour les entretiens techniques et les tests d'embauche."
-- "J'aimerais partager ce que j'ai appris en entreprise, mais créer et maintenir un blog personnel prend trop de temps."
-- "C'est difficile de garder le contact avec l'école et les nouvelles promotions une fois qu'on est pris dans le rythme du travail."
-- "J'ai besoin de conseils réels sur le marché marocain, pas seulement de théories abstraites lues sur des forums étrangers."
-
-### B. Ce qu'ils Font (Comportements et Pratiques Observés)
-- Échangent ponctuellement des conseils ou des offres d'emploi sur des canaux informels éphémères (WhatsApp, serveurs Discord).
-- Cherchent des ressources techniques sur Google, mais peinent à trouver des retours d'expérience contextualisés.
-- Partagent occasionnellement des extraits de code sur GitHub sans explication narrative autour de leur parcours.
-- Consultent majoritairement les contenus web sur leur smartphone pendant les trajets ou pauses.
-
-### C. Ce qu'ils Pensent (Croyances et Préoccupations Implicites)
-- "Est-ce que mon expérience est assez légitime pour mériter un article public ?" (Syndrome de l'imposteur chez les jeunes diplômés).
-- "Si la plateforme demande trop d'étapes de configuration pour publier, je ne l'utiliserai pas."
-- "J'aimerais être reconnu par mes anciens formateurs et pairs comme un professionnel accompli."
-- "Les conseils d'un ancien qui a suivi le même cursus que moi ont dix fois plus de valeur que n'importe quel tutoriel générique."
-
-### D. Ce qu'ils Ressentent (Émotions et Sentiments Dominants)
-- **Fierté :** Désir sincère de rendre à la communauté ce qu'elle leur a apporté et de valoriser leur réussite.
-- **Anxiété :** Appréhension des apprenants face à la transition vers le premier emploi et aux attentes des recruteurs.
-- **Isolement technique :** Sentiment éprouvé par certains lauréats lors de leurs premières semaines en entreprise face à des stacks complexes.
-- **Bienveillance :** Volonté unanime d'entraide et de solidarité intergénérationnelle entre promotions.
-
----
-
-## 3. Analyse des Frustrations & Douleurs (Pains)
-
-Les freins majeurs identifiés sont :
-- **Perte de capitalisation :** Les retours d'expérience partagés à l'oral ou par message disparaissent sans laisser de trace durable.
-- **Complexité des outils existants :** La création d'un blog personnel autonome (hébergement, design, maintenance) représente un coût d'entrée trop élevé pour un jeune actif.
-- **Manque de filtre qualité :** Sur les plateformes ouvertes, absence de tri éditorial garantissant la fiabilité technique des articles.
-- **Crainte du jugement :** Hésitation à publier par peur des retours négatifs ou du manque de relecture préalable.
-
----
-
-## 4. Analyse des Aspirations & Gains Attendus (Gains)
-
-Les bénéfices recherchés par les usagers sont :
-- **Simplicité extrême de publication :** Un éditeur accessible permettant d'écrire, de sauvegarder en brouillon et de soumettre en quelques clics.
-- **Visibilité professionnelle ciblée :** Mise en avant du profil auteur avec liens vers LinkedIn et GitHub facilitant les opportunités professionnelles.
-- **Inspiration concrète et locale :** Découverte de parcours authentiques inspirant confiance aux apprenants en formation.
-- **Cadre rassurant de modération :** Processus de validation éditoriale qui valide la forme et rassure l'auteur avant parution publique.
-
----
-
-## 5. Traduction en Opportunités pour le Blog
-
-Ces constats orientent directement l'architecture fonctionnelle de la solution :
-- Concevoir un parcours de lecture épuré, centré sur la lisibilité et le confort visuel.
-- Intégrer un système de catégories thématiques explicites (Carrière, Laravel, Astuces, Insertion).
-- Fournir un profil auteur complet valorisant le lauréat.
-- Mettre en place un statut brouillon / soumis / validé pour fiabiliser la production éditoriale.
+## 4. Synthèse : Douleurs (Pains), Gains & Opportunités
+- **Frustrations (Pains) :** Pertes d'infos sur messagerie, coût technique d'un blog perso, peur du jugement sans relecture.
+- **Gains attendus :** Publication simple en brouillon, profil pro (LinkedIn, GitHub), lecture mobile fluide et modération claire.
+- **Opportunités produit :**
+  - Interface mobile-first rapide avec filtres par catégories, tags et temps de lecture.
+  - Fiche auteur valorisant chaque lauréat et cycle éditorial simple (`Brouillon`, `Révision`, `Publié`, `Archivé`).

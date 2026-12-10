@@ -1,26 +1,22 @@
-# Dossier de Documentation libre (`docs/`)
+# Documentation d'Ingénierie : Blog des Lauréats
 
-Ce document explique à l'apprenant le rôle de ce dossier dans le projet et les éléments à y déposer.
+Ce dossier regroupe les livrables d'ingénierie logicielle du projet **Blog des Lauréats**.
 
----
+## Sommaire des Livrables par Phase
+- **Cadrage & Stack Technique :**
+  - [Note de cadrage (In-Scope / Out-of-Scope)](./cadrage/note-cadrage.md)
+  - [Dossier de stack technique](./cadrage/stack-technique.md)
+- **Analyse & Utilisateurs :**
+  - [Carte d'empathie](./analyse/empathie.md)
+  - [Fiches Personas](./analyse/personas.md)
+- **Produit :**
+  - [Vision Produit et Point of View (POV)](./produit/vision-produit.md)
+- **Conception & Prototypage :**
+  - [UI Kit Tailwind CSS & Preline UI](./conception/ui-kit.md)
+  - [User Flow de la page d'accueil](./conception/user-flow.md)
+  - [Spécification de la maquette Sprint 1](./conception/maquettes-sprint-1.md)
+  - [Maquette HTML interactive](./conception/maquettes/index.html)
 
-## 1. Rôle du dossier
-
-- Ce dossier est un espace d'expression libre pour l'apprenant.
-- Il permet à l'apprenant de documenter des recherches personnelles, des veilles techniques ou des analyses complémentaires non demandées explicitement par le formateur.
-- Il favorise la prise d'initiative et l'approfondissement personnel.
-
----
-
-## 2. Contenu attendu dans ce dossier
-
-L'apprenant peut y placer :
-- Des comptes-rendus de recherches ou de veilles technologiques personnelles.
-- Des notes d'expérimentation ou des comparatifs d'outils.
-- Des guides ou mémos techniques personnels utiles pour son travail.
-
----
-
-## 3. Guides méthodologiques disponibles
-
-- [Guide du Workflow des Tutoriels](./workflow-tuto.md) : Cycle de vie en 6 étapes (Cadrage, Conception, Réalisation, Vérification, Synchronisation, Clôture), gestion de l'espace `.sync/` et traçabilité dans le front-matter.
+## Références Agiles Associées
+- [Product Backlog Scrum](../scrum/product-backlog.md)
+- [Engagement et revues des sprints](../sprints/sprint-0.md)

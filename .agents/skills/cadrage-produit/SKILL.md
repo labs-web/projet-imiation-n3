@@ -3,6 +3,7 @@ name: cadrage-produit
 description: >-
   Gouverne le cadrage fonctionnel SMART du MVP (In-Scope / Out-of-Scope) et la justification
   rationnelle approfondie de la stack technique de référence de tout projet web applicatif.
+version: 1.0.0
 ---
 
 # Skill Cadrage Produit : /cadrage-produit

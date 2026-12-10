@@ -19,7 +19,7 @@ La réalisation du sprint produit deux catégories étanches de livrables :
 
 ### 2.1. Livrables de Code Source
 - **Code Applicatif Exécutable :** Situé directement dans les répertoires sources de l'application (`src/` : contrôleurs, modèles, services, vues, routes, tests, migrations).
-- **Code à Apprendre (`code-a-apprendre/`) :** Ensemble du code final fonctionnel et recetté du sprint, servant d'étalon didactique pour la production des tutoriels aval (Phases 6 et 7).
+- **Code à Apprendre (`code-a-apprendre/`) :** Ensemble du code final fonctionnel et recetté du sprint (Phase 6), servant d'étalon didactique pour la production des tutoriels aval (Phases 8 et 10).
 
 ### 2.2. Livrables Documentaires & Théoriques (`docs/`)
 - Les artefacts de conception et d'ingénierie (documents sans code exécutable) sont hébergés dans le dossier **`docs/`** de réalisation du sprint.
@@ -35,5 +35,5 @@ La réalisation du sprint produit deux catégories étanches de livrables :
 
 ## 3. Règle de Non-Substitution des Rôles
 
-- **Agent de Phase 4 (`agent-concepteur-uas-sprints-nX`) :** Spécifie le carnet de sprint, calibre la charge cognitive sous validation du concepteur, structure les UAs et définit le cahier des charges des livrables attendus dans `docs/`.
-- **Agent de Phase 5 (`agent-developpeur-sprint-nX`) :** Développe l'application de référence (`src/`), implémente la suite de tests (`tests/`), isole le code recetté dans `code-a-apprendre/` et produit les livrables documentaires associés dans `docs/`.
+- **Agent de Phase 5 / 7 (`agent-concepteur-uas-sprints-nX`) :** Spécifie le programme des sprints, structure les UAs et définit le cahier des charges des livrables attendus dans `docs/`.
+- **Agent de Phase 4 / 6 (`agent-developpeur-sprint-nX`) :** Développe l'application globale (Phase 4) puis chaque sprint avec ses tests (`src/`, `tests/`), isole le starter `dossier-depart/` et `code-a-apprendre/` (Phase 6) et produit les livrables documentaires associés dans `docs/`.

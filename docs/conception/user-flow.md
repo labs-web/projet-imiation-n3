@@ -1,9 +1,5 @@
 # User Flow : Page d'Accueil du Blog des Lauréats
 
-> Livrable d'ingénierie logicielle — Étape 12 du flux de développement (Design Thinking : Parcours Utilisateur & User Flow).
-
----
-
 ## 1. Objectifs & Acteurs du Flux
 
 ### Acteurs Cibles
@@ -55,7 +51,7 @@ flowchart TD
 - **Comportement Mobile :** Les liens sont regroupés dans un menu tiroir rétractable activé par le bouton hamburger Alpine.js.
 
 ### Étape 2 : Hero Section & Proposition de Valeur
-- **Éléments visuels :** Titre fort valorisant l'expérience terrain des anciens, sous-titre explicatif, badge communautaire Solicode Tanger et indicateurs d'impact (30+ Lauréats, 50+ Articles, 100% Retours réels).
+- **Éléments visuels :** Titre clair sur l'expérience des anciens et sous-titre court. Badge Solicode Tanger et indicateurs clés (30+ Lauréats, 50+ Articles, 100% Retours réels).
 - **Bouton d'action principal (CTA) :** "Explorer les articles" provoquant un défilement fluide vers la grille de lecture.
 
 ### Étape 3 : Sélection & Filtrage Dynamique par Catégorie
@@ -77,15 +73,15 @@ flowchart TD
   - Clic sur l'auteur : prévisualisation du profil avec liens LinkedIn et GitHub.
 
 ### Étape 5 : Navigation & Pagination
-- **Comportement :** Au bas de la grille, une barre de pagination permet de naviguer entre les pages d'articles lorsque le volume dépasse la limite par page (9 articles).
+- **Comportement :** En bas de grille, une pagination permet de changer de page. Elle s'active au-delà de 9 articles.
 
 ---
 
 ## 4. Gestion des États Limites (Edge Cases)
 
 - **État Vide (Empty State) :**
-  - Si un filtre ou une recherche ne renvoie aucun résultat, la grille affiche une illustration sobre, un message bienveillant ("Aucun article trouvé dans cette catégorie pour le moment") et un bouton "Réinitialiser les filtres".
+  - Si aucun article ne correspond, la grille affiche une illustration simple. Elle montre le message "Aucun article trouvé dans cette catégorie pour le moment" et un bouton "Réinitialiser les filtres".
 - **État Écran Étroit (Mobile State) :**
-  - Sur mobile, la grille passe en colonne unique (1 carte par ligne), les filtres deviennent défilables horizontalement avec le doigt, et la barre de navigation se replie dans un menu accessible.
+  - Sur mobile, la grille affiche 1 carte par ligne. Les filtres défilent horizontalement, et le menu se replie dans un tiroir mobile.
 - **État d'Erreur (Error State) :**
   - Si une ressource est indisponible, l'application propose un bouton de retour à l'accueil clair.

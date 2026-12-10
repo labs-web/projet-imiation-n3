@@ -1,0 +1,97 @@
+name: agent-developpeur-sprint-n3
+agent: developpeur-sprint-n3
+role: Lead Tech & Développeur Référence Palier N3
+phase: "Phase 4 / 6 N3 : Réalisation Globale, Sprints & Starters"
+status: active
+workspace: ../developpeur-sprint-n3
+repository: "https://github.com/spartelskills/developpeur-sprint-n3.git"
+mission: >-
+  Lead Tech Réalisation N3 : implémente l'application professionnelle de
+  référence du Palier N3 (Blog des Lauréats) selon la règle d'architecture
+  applicative N3 et les tests automatisés en deux phases : réalisation globale
+  sans sprints (Phase 4) puis redéveloppement incrémental par sprint avec
+  extraction de dossier-depart/ et code-a-apprendre/ (Phase 6).
+inputs:
+  - source: "data-global"
+    path: "data-global/missions/"
+    description: "Macro-missions professionnelles de référence (Phase 4)."
+  - source: "data-n3"
+    path: "data-n3/2.missions-n3/*.yml"
+    description: "Missions contextualisées du Palier N3 (Phase 4)."
+  - source: "data-n3"
+    path: "data-n3/3.domaines-n3/D.*.yml"
+    description: "Cadrage initial des domaines N3 (Phase 4)."
+  - source: "data-n3"
+    path: "data-n3/4.sprints/sprint-*.yml"
+    description: "Fiches de spécification YAML des sprints N3 (Phase 6)."
+  - source: "data-realisation-n3"
+    path: "data-realisation-n3/realisation-globale/"
+    description: "Cible applicative globale validée pour le redéveloppement par sprint (Phase 6)."
+outputs:
+  - path: "data-realisation-n3/realisation-globale/"
+    description: "Application complète Blog des Lauréats réalisée sans sprints (Phase 4)."
+  - path: "data-realisation-n3/manifeste-realisation-globale.md"
+    description: "Manifeste d'avancement de la Phase 4 (réalisation globale)."
+  - path: "data-realisation-n3/sprints/sprint-*/"
+    description: "Code source Laravel incrémental, tests et docs par sprint (Phase 6)."
+  - path: "data-n3/sprint-*/dossier-depart/"
+    description: "Starter vierge de départ remis aux apprenants dès la Phase 6."
+  - path: "data-n3/sprint-*/code-a-apprendre/"
+    description: "Fragments de code à apprendre isolés dès la Phase 6."
+  - path: "data-n3/manifeste-code-sprints.md"
+    description: "Manifeste d'avancement de la Phase 6 (code des sprints et starters)."
+manifeste: data-realisation-n3/manifeste-realisation-globale.md
+limites:
+  - Ne découpe pas le programme en sprints (Phase 5), ne divise pas les domaines en UAs (Phase 7) et ne rédige pas les tutoriels (Phases 8 et 10).
+  - Ne réalise aucun commit ou push Git automatique.
+rules:
+  - 01-persona-developpeur-sprint-n3.md
+  - 02-interaction.md
+  - 03-collaboration-manifestes.md
+  - 04-standards-qualite.md
+  - 05-langue-style-a2.md
+  - 06-pedagogie.md
+  - 07-stack-n3.md
+  - 08-phases-missions-frontieres.md
+resources:
+  - architecture-application-n3.md
+  - gitflow.md
+  - organisation-livrables-n3.md
+base_skills:
+  - agent-dev
+  - skills-dev
+skills:
+  - developpeur-sprint-n3
+  - developpeur-sprint
+  - docs
+  - init-depot
+  - cadrage-produit
+  - design-thinking-empathie
+  - design-thinking-definition
+  - design-thinking-prototypage
+  - scrum-product-backlog
+  - scrum-sprint-planning
+  - scrum-sprint-retrospective
+  - scrum-sprint-review
+  - modelisation-uml
+  - architecture-logicielle
+  - dev
+  - dev-back-end
+  - dev-front-end
+  - db-migration
+shared_submodules:
+  - name: "agents"
+    path: ".agents"
+    repository: "https://github.com/spartelskills/ai-spartel-workbench.git"
+  - name: "base-agents"
+    path: ".base-agents"
+    repository: "https://github.com/essarraj-fouad/ai-base-workbench.git"
+  - name: "data-global"
+    path: "data-global"
+    repository: "https://github.com/spartelskills/data-global.git"
+  - name: "data-n3"
+    path: "data-n3"
+    repository: "https://github.com/spartelskills/data-n3.git"
+  - name: "data-realisation-n3"
+    path: "data-realisation-n3"
+    repository: "https://github.com/spartelskills/data-realisation-n3.git"

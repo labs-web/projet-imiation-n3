@@ -3,6 +3,7 @@ name: scrum-product-backlog
 description: >-
   Gouverne la conception, le découpage INVEST, la formulation des critères d'acceptation
   et l'ordonnancement MoSCoW du Product Backlog Scrum de tout projet logiciel.
+version: 1.0.0
 ---
 
 # Skill Product Backlog Scrum : /scrum-product-backlog
@@ -23,11 +24,12 @@ Prendre en charge la gestion du réservoir vivant des exigences de tout projet w
 - **Quand NE PAS l'activer :**
   - Cadrage de la vision stratégique globale (utiliser `design-thinking-definition`).
   - Planification détaillée des tâches techniques du sprint actif (utiliser `realisation-sprint`).
-  - Développement applicatif des fonctionnalités (utiliser `developpement-laravel`).
+  - Développement applicatif des fonctionnalités (utiliser `dev`).
 
 ## 3. Missions Disponibles
 L'agent identifie le travail demandé et exécute la mission correspondante située dans `missions/` :
 - missions/ordonner-backlog.md : Établit et ordonne le Product Backlog complet en User Stories INVEST priorisées selon MoSCoW (`scrum/product-backlog.md`).
+- missions/affiner-backlog.md : Prépare les User Stories prêtes (DoR) pour le sprint suivant (`scrum/backlog-refinement-s{N+1}.md`).
 
 ## 4. Règles Obligatoires
 - Démarche 100% générique applicable à tout projet web réel sans dépendance à des tutoriels ou labs.
