@@ -3,6 +3,7 @@ name: design-thinking-prototypage
 description: >-
   Gouverne la phase Prototypage du Design Thinking : User Flow textuel,
   spécification d'UI Kit (Tailwind / Preline) et maquettes interactives en HTML et CSS.
+version: 1.0.0
 ---
 
 # Skill Prototypage & UI Design : /design-thinking-prototypage

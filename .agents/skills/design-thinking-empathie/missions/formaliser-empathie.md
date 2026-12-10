@@ -1,7 +1,7 @@
 # Mission : Formalisation de la Carte d'Empathie (`formaliser-empathie.md`)
 
 ## 1. Contexte & Rôle
-Cette mission produit les preuves terrain dans `docs/analyse/rapport-empathie.md` (protocole, panel interrogé, grille d'entretien, observations brutes) et la synthèse dans la **Carte d'Empathie** (`docs/analyse/empathie.md`), sans dupliquer les 4 quadrants entre les deux documents.
+Cette mission produit uniquement la **Carte d'Empathie** (`docs/analyse/empathie.md`). Les 4 quadrants (*Dit, Fait, Pense, Ressent*) sont structurés **par persona** dans ce fichier unique, sans générer de `rapport-empathie.md` redondant ni dupliquer `personas.md`.
 
 ---
 

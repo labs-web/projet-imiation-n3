@@ -3,6 +3,7 @@ name: scrum-sprint-retrospective
 description: >-
   Gouverne l'animation de la Rétrospective agile d'équipe, l'analyse réflexive
   du fonctionnement interne et le plan d'actions d'amélioration continue.
+version: 1.0.0
 ---
 
 # Skill Rétrospective de Sprint : /scrum-sprint-retrospective

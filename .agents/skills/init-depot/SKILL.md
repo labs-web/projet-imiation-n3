@@ -3,6 +3,7 @@ name: init-depot
 description: >-
   Initialise l'infrastructure physique du dépôt Git d'un projet web, configure le .gitignore
   de référence, structure l'arborescence standardisée et rédige le README d'accueil vitrine.
+version: 1.0.0
 ---
 
 # Skill Initialisation du Dépôt : /init-depot

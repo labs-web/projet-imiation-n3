@@ -3,6 +3,7 @@ name: design-thinking-definition
 description: >-
   Gouverne la phase Définition du Design Thinking : formalisation de la Vision Produit
   (Product Goal), énoncé du Point of View (POV) et cadrage de la proposition de valeur.
+version: 1.0.0
 ---
 
 # Skill Définition & Vision Produit : /design-thinking-definition

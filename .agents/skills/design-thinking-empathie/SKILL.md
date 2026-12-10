@@ -10,8 +10,8 @@ version: 1.0.0
 
 ## 1. Mission
 Prendre en charge l'exploration et la compréhension approfondie des utilisateurs cibles de tout projet web :
-1. Documenter les entretiens terrain dans un **Rapport d'Empathie** (`docs/analyse/rapport-empathie.md`) puis synthétiser les observations dans la **Carte d'Empathie** (`docs/analyse/empathie.md`) sans dupliquer les quadrants.
-2. Modéliser les profils archétypaux représentatifs sous forme de **Fiches Personas** (`docs/analyse/personas.md`).
+1. Synthétiser les observations terrain dans une **Carte d'Empathie par persona** (`docs/analyse/empathie.md`, sans `rapport-empathie.md` séparé).
+2. Modéliser les profils archétypaux représentatifs sous forme de **Fiches Personas** (`docs/analyse/personas.md`) sans dupliquer les 4 quadrants.
 
 ## 2. Déclenchement
 - **Quand l'activer :**

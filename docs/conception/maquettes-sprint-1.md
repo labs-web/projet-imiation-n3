@@ -1,12 +1,8 @@
 # Spécification de la Maquette d'Accueil : Blog des Lauréats
 
-> Livrable d'ingénierie logicielle — Étape 13 du flux de développement (Design Thinking : Spécification & Prototype de la Maquette).
-
----
-
 ## 1. Prototype Concret en HTML et CSS
 
-Conformément aux directives d'ingénierie, la maquette interactive de la page d'accueil a été entièrement codée en **HTML5 et CSS** sous forme de prototype autonome exécutable dans n'importe quel navigateur web.
+La maquette interactive de la page d'accueil utilise **HTML5 et CSS**. C'est un prototype autonome testable dans un navigateur web.
 
 - **Accès direct au prototype interactif :**
   👉 [Consulter la Maquette HTML & CSS (docs/conception/maquettes/index.html)](./maquettes/index.html)

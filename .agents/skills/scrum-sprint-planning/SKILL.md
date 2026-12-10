@@ -3,6 +3,7 @@ name: scrum-sprint-planning
 description: >-
   Gouverne la planification de sprint Scrum, la formulation du Sprint Goal,
   la sélection des User Stories du backlog et le découpage en tâches techniques.
+version: 1.0.0
 ---
 
 # Skill Planification de Sprint : /scrum-sprint-planning
@@ -23,7 +24,7 @@ Prendre en charge la contractualisation et la préparation opérationnelle de to
 - **Quand NE PAS l'activer :**
   - Cadrage et priorisation globale du carnet de produit (utiliser `scrum-product-backlog`).
   - Revue contradictoire et rétrospective de clôture de sprint (utiliser `realisation-sprint`).
-  - Développement applicatif direct de fonctionnalités (utiliser `developpement-laravel`).
+  - Développement applicatif direct de fonctionnalités (utiliser `dev`).
 
 ## 3. Missions Disponibles
 L'agent identifie le besoin et exécute la mission correspondante située dans `missions/` :
