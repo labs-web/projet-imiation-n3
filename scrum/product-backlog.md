@@ -19,9 +19,10 @@ Le backlog s'appuie sur [la Vision Produit](../docs/produit/vision-produit.md) e
   - En tant que Youssef, je souhaite lire un article publié complet afin de comprendre ses détails techniques. (Erreur 404 si absent ou non publié).
 - **US-02 — Liste et carrousel d'articles publiés (Epic 1, 3 pts) :**
   - En tant que Youssef, je souhaite voir les derniers articles sur l'accueil afin de suivre les parutions. (Carrousel de 3 articles, pagination à 9/page).
-- **US-03 — Filtrage et CRUD Catégories (Epic 1 & 4, 5 pts) :**
+- **US-03A — Filtrage public des articles par catégorie (Epic 1, 2 pts) :**
   - En tant que Youssef, je souhaite filtrer les articles par catégorie afin de cibler un sujet.
-  - En tant que Karim, je souhaite gérer les catégories afin de classer le blog. (Blocage si articles liés).
+- **US-03B — CRUD Administration des Catégories `/admin/categories` (Epic 4, 3 pts) :**
+  - En tant que Karim, je souhaite gérer les catégories dans `/admin/categories` afin de classer le blog. (Compteur d'articles et blocage si articles liés).
 - **US-04 — Authentification et profil lauréat (Epic 2, 3 pts) :**
   - En tant que Sara, je souhaite me connecter et éditer mon profil afin de contribuer sur le blog. (CSRF et Bcrypt).
 - **US-05 — Rédaction d'articles avec tags Many-to-Many (Epic 3, 5 pts) :**
