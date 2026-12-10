@@ -6,7 +6,7 @@ trigger: always_on
 
 ## 1. Exigences Techniques Communes
 - **Encodage strict :** UTF-8 sans BOM obligatoire sur 100% des fichiers créés ou modifiés.
-- **Zéro Tableau dans les manifestes :** Les fichiers `manifeste-*.md` et `manifest-ai-spartel-workbench.md` utilisent exclusivement des listes hiérarchisées.
+- **Zéro Tableau dans les manifestes :** Les fichiers `manifeste-*.md` et `manifest-ai-workbench.md` utilisent exclusivement des listes hiérarchisées.
 - **Interdiction de Commit Automatique :** Aucun commit ou push Git autonome sans validation préalable du Concepteur (règle 02).
 - **Scripts 100% JavaScript :** Aucun script `.ps1` dans l'outillage interne (`skills/*/scripts/*.cjs`).
 - **Interdiction des cases à cocher (`- [ ]`, `- [x]`) :** Proscrites dans toutes les règles, compétences et documentations (pour éviter la détection parasite de TODOs par l'IDE) ; utiliser exclusivement des puces standards (`- `).
